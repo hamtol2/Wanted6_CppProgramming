@@ -2,5 +2,6 @@
   <Configurations>
     <Platform Name="x64" />
   </Configurations>
-  <Project Path="01_BuildAndLink/01_BuildAndLink.vcxproj" />
+  <Project Path="01_BuildAndLink/01_BuildAndLink.vcxproj" Id="b319a48e-b534-4507-85b0-883333c23cae" />
+  <Project Path="02_PointerAndReference/02_PointerAndReference.vcxproj" Id="f4e902fa-2807-4994-8471-16bcd26d70bb" />
 </Solution>
