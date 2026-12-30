@@ -7,4 +7,5 @@
   <Project Path="03_StackAndHeap/03_StackAndHeap.vcxproj" Id="62affec8-d550-482f-935b-0e93a5b7724e" />
   <Project Path="04_String/04_String.vcxproj" Id="e8bdfb6c-da54-4f37-a7f8-38c95ec36bcb" />
   <Project Path="05_ClassAndLifeCycle/05_ClassAndLifeCycle.vcxproj" Id="e9f90efc-45e5-44b1-9f1f-3eecc45d9d9b" />
+  <Project Path="06_OperatorOverloading/06_OperatorOverloading.vcxproj" Id="c1581d48-d029-4404-b5c3-792d731e06b9" />
 </Solution>
