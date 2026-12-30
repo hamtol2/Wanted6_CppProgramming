@@ -13,7 +13,9 @@ int main()
 	Vector2 a(1.0f, 2.0f);
 	Vector2 b(3.0f, 4.0f);
 
-	Vector2 c = a + b;
+	Vector2 c = 10.0f * (a + b);
+	c = 10.0f * c;
+	//c = c * 10.0f;
 
 	std::cout << c << "\n";
 	//Vector2 c = a.operator+(b);

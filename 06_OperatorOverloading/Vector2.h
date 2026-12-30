@@ -33,3 +33,9 @@ public:
 	// 인덱스 연산자 오버로딩.
 	//float& operator[](int index);
 };
+
+// 비멤버 함수로 연산자 오버로딩.
+inline Vector2 operator*(float scalar, const Vector2& vector)
+{
+	return Vector2(vector.x * scalar, vector.y * scalar);
+}
